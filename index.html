@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رسالة ليكي ❤️</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    padding: 50px;
+}
+.box {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+}
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="login">
+    <h2>ادخلي الباسورد 👀</h2>
+    <input type="password" id="pass">
+    <br><br>
+    <button onclick="checkPass()">دخول</button>
+</div>
+
+<div class="box hidden" id="content">
+    <h1>لـ توتا ❤️</h1>
+    <p>
+    مش عارف أبدأ ازاي… بس عارف إني زعلتك 💔<br><br>
+    فاكرة ضحكتنا سوا؟ فاكرة كل التفاصيل الصغيرة؟<br><br>
+    أنا غلطت… وحقك عليا بجد 😔<br><br>
+    انتي مش حاجة عادية في حياتي…<br><br>
+    لو لسه في جزء صغير في قلبك ليا، اديني فرصة واحدة بس أصلح كل حاجة ❤️
+    </p>
+</div>
+
+<script>
+function checkPass() {
+    var password = document.getElementById("pass").value;
+    if(password === "tota123") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("غلط 😏");
+    }
+}
+</script>
+
+</body>
+</html>
